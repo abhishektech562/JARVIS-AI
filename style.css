@@ -1,0 +1,107 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #020914;
+  color: #00eaff;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.dashboard {
+  min-height: 100vh;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background:
+    radial-gradient(circle at center, #07334b 0%, #020914 55%);
+}
+
+header, footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+header h2 {
+  letter-spacing: 4px;
+  text-shadow: 0 0 15px #00eaff;
+}
+
+#status {
+  font-size: 11px;
+  color: #00ff9d;
+}
+
+.core-area {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+.core {
+  width: 220px;
+  height: 220px;
+  border: 3px solid #00eaff;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  box-shadow:
+    0 0 20px #00eaff,
+    inset 0 0 30px #007bff;
+  animation: pulse 2s infinite ease-in-out;
+}
+
+.inner-core {
+  width: 145px;
+  height: 145px;
+  border: 2px solid #00eaff;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+  font-weight: bold;
+  background: #031a2c;
+}
+
+#message {
+  letter-spacing: 2px;
+  font-size: 17px;
+}
+
+.core-area p {
+  font-size: 12px;
+  letter-spacing: 4px;
+}
+
+button {
+  background: transparent;
+  border: 1px solid #00eaff;
+  color: #00eaff;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 15px #007bff;
+}
+
+footer {
+  font-size: 10px;
+  color: #7acbdf;
+}
+
+@keyframes pulse {
+  50% {
+    transform: scale(1.06);
+    box-shadow: 0 0 45px #00eaff;
+  }
+}
